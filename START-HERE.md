@@ -1,0 +1,9 @@
+# PRIZMA-GIFZ V3.2.3 — Final Studio Review Build
+
+Open `index.html` in Chrome or Edge. The live studio opens first with a six-item signature coffee gift kit. Enter a brand name or upload an artwork image, choose Apply branding to entire kit, and select the surfaces directly on the scene. Use Detail view, the print finish and colour controls, and export a clean PNG. The Quote page retains the exact selected kit and artwork; unconfirmed supplier prices remain enquiry-only.
+
+The scene is an AI-generated, unbranded 1536×1024 concept image. PNG export is 2304×1536, composited from the source rather than a native 4K render. Six calibrated visual areas are available; arbitrary kit combinations continue to use separate product previews. This is not an exact supplier product photograph, physically measured print proof, a 3D engine, or a live generative AI API. The second generated screen concept was not used because it contained fixed branding and UI elements.
+
+The complete inherited 216-entry catalogue, existing customer journey and local dashboards are in the self-contained HTML. The earlier full-stack source is included under inherited-source for migration; no new production backend integration is claimed. Never deploy private supplier records or demo dashboards as publicly accessible production endpoints. Supplier permissions, actual product geometry, white-label and regulatory labels, production authentication, payments and prices require confirmation.
+
+18/18 targeted browser checks passed in Chromium via rendered HTML (direct file/network navigation is blocked in the test environment). Full production regression and persistence across real-origin reloads were not tested. See test-results.json and test_studio.py. The sample NOVA STUDIO name is fictional demonstration text, not a customer endorsement.

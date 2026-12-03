@@ -1,0 +1,74 @@
+[
+  {
+    "test": "Default live scene visible",
+    "pass": true
+  },
+  {
+    "test": "All six surfaces present",
+    "pass": true
+  },
+  {
+    "test": "Brand propagated across six surfaces",
+    "pass": true
+  },
+  {
+    "test": "Coffee label present",
+    "pass": true
+  },
+  {
+    "test": "Box selected and personalised",
+    "pass": true
+  },
+  {
+    "test": "Detail crop changes viewBox",
+    "pass": true
+  },
+  {
+    "test": "Wide view restored",
+    "pass": true
+  },
+  {
+    "test": "Scene export 2304x1536",
+    "pass": true
+  },
+  {
+    "test": "Uploaded logo layer appears",
+    "pass": true
+  },
+  {
+    "test": "Artwork revision saved",
+    "pass": true
+  },
+  {
+    "test": "Individual product mode available",
+    "pass": true
+  },
+  {
+    "test": "Whole scene restored",
+    "pass": true
+  },
+  {
+    "test": "Quote uses scene preview",
+    "pass": true
+  },
+  {
+    "test": "Purchase blocked for unconfirmed rates",
+    "pass": true
+  },
+  {
+    "test": "Catalogue retained",
+    "pass": true
+  },
+  {
+    "test": "Studio restores selected kit",
+    "pass": true
+  },
+  {
+    "test": "Desktop no JS errors",
+    "pass": true
+  },
+  {
+    "test": "Mobile no horizontal overflow",
+    "pass": true
+  }
+]

@@ -1,0 +1,13 @@
+# Exclude inherited source archives and private supplier mappings (NEVER deploy publicly)
+inherited-source/
+PRIVATE_DO_NOT_DEPLOY/
+*.zip
+
+# OS / editor / Python artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.pytest_cache/
+_site/
