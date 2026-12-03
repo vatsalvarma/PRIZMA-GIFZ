@@ -2,7 +2,7 @@
 
 Interactive corporate gifting catalogue and live brand customisation studio demo, configured for **GitHub Pages**.
 
-- **Live site:** https://vatsalvarma.github.io/PRIZMA-GIFZ/
+- **Live site:** 
 - **Repository:** https://github.com/vatsalvarma/PRIZMA-GIFZ
 
 ## Previews & Assets
