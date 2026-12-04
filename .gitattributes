@@ -1,17 +1,7 @@
-# Exclude HTML
-*.html linguist-detectable=false
-**/*.html linguist-detectable=false
+# Exclude all files from language statistics
+* linguist-vendored=true
+**/* linguist-vendored=true
 
-# Exclude other languages
-*.java linguist-detectable=false
-**/*.java linguist-detectable=false
-
-*.js linguist-detectable=false
-**/*.js linguist-detectable=false
-
-*.css linguist-detectable=false
-**/*.css linguist-detectable=false
-
-# Include Python
-*.py linguist-detectable=true
-**/*.py linguist-detectable=true
+# Include Python files
+*.py linguist-vendored=false
+**/*.py linguist-vendored=false
