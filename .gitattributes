@@ -1,2 +1,7 @@
-* linguist-vendored=true
+*.html linguist-vendored=true
+**/*.html linguist-vendored=true
+*.htm linguist-vendored=true
+**/*.htm linguist-vendored=true
+
 *.py linguist-vendored=false
+**/*.py linguist-vendored=false
