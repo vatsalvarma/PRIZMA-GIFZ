@@ -1,7 +1,6 @@
-# Exclude all files from language statistics
-* linguist-vendored=true
-**/* linguist-vendored=true
+*.py linguist-language=Python
+*.py linguist-detectable=true
 
-# Include Python files
-*.py linguist-vendored=false
-**/*.py linguist-vendored=false
+*.java linguist-detectable=false
+*.html linguist-detectable=false
+*.js linguist-detectable=false
