@@ -1,0 +1,920 @@
+{
+  "industries": {
+    "realestate": "Real estate",
+    "it": "IT & software",
+    "healthcare": "Healthcare",
+    "architecture": "Architecture & interiors",
+    "banking": "Banking & finance",
+    "fitness": "Fitness",
+    "hospitality": "Hospitality",
+    "education": "Education",
+    "auto": "Automobile",
+    "manufacturing": "Manufacturing",
+    "startups": "Startups",
+    "creative": "Creative agencies",
+    "beauty": "Beauty & salons",
+    "travel": "Travel",
+    "coffee": "Coffee & cafés",
+    "retail": "Retail",
+    "legal": "Legal services",
+    "construction": "Construction",
+    "agriculture": "Agriculture",
+    "media": "Media & entertainment"
+  },
+  "products": [
+    {
+      "id": "notebook",
+      "name": "Hardcover notebook",
+      "category": "Stationery",
+      "shape": "notebook",
+      "cost": 83,
+      "material": "paper / board",
+      "recipients": [
+        "employees",
+        "clients",
+        "vip"
+      ],
+      "occasions": [
+        "onboarding",
+        "newyear",
+        "appreciation"
+      ],
+      "industries": [
+        "all"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "pen",
+      "name": "Metal ballpoint pen",
+      "category": "Stationery",
+      "shape": "pen",
+      "cost": 34,
+      "material": "metal",
+      "recipients": [
+        "employees",
+        "clients",
+        "vip"
+      ],
+      "occasions": [
+        "all"
+      ],
+      "industries": [
+        "all"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "mug",
+      "name": "Ceramic mug",
+      "category": "Drinkware",
+      "shape": "mug",
+      "cost": 74,
+      "material": "ceramic",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "christmas",
+        "newyear",
+        "appreciation"
+      ],
+      "industries": [
+        "coffee",
+        "hospitality",
+        "retail",
+        "education",
+        "it",
+        "creative"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "bottle",
+      "name": "Steel water bottle",
+      "category": "Drinkware",
+      "shape": "bottle",
+      "cost": 145,
+      "material": "stainless steel",
+      "recipients": [
+        "employees",
+        "clients",
+        "vip"
+      ],
+      "occasions": [
+        "onboarding",
+        "newyear",
+        "appreciation"
+      ],
+      "industries": [
+        "fitness",
+        "healthcare",
+        "it",
+        "manufacturing",
+        "construction"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "tote",
+      "name": "Canvas tote bag",
+      "category": "Bags",
+      "shape": "bag",
+      "cost": 67,
+      "material": "canvas",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "event",
+        "onboarding"
+      ],
+      "industries": [
+        "retail",
+        "education",
+        "coffee",
+        "agriculture",
+        "creative"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "calendar",
+      "name": "Desk calendar 2027",
+      "category": "Stationery",
+      "shape": "calendar",
+      "cost": 48,
+      "material": "paper / board",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "newyear"
+      ],
+      "industries": [
+        "all"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "mousepad",
+      "name": "Printed mouse pad",
+      "category": "Desk",
+      "shape": "mat",
+      "cost": 45,
+      "material": "rubber / fabric",
+      "recipients": [
+        "employees"
+      ],
+      "occasions": [
+        "onboarding",
+        "event"
+      ],
+      "industries": [
+        "it",
+        "startups",
+        "creative",
+        "banking"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "keychain",
+      "name": "Metal key ring",
+      "category": "Accessories",
+      "shape": "key",
+      "cost": 29,
+      "material": "metal",
+      "recipients": [
+        "clients"
+      ],
+      "occasions": [
+        "appreciation",
+        "event"
+      ],
+      "industries": [
+        "realestate",
+        "auto",
+        "hospitality",
+        "retail"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "box",
+      "name": "Standard gift box",
+      "category": "Packaging",
+      "shape": "box",
+      "cost": 61,
+      "material": "paperboard",
+      "recipients": [
+        "all"
+      ],
+      "occasions": [
+        "all"
+      ],
+      "industries": [
+        "all"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "card",
+      "name": "Printed message card",
+      "category": "Packaging",
+      "shape": "card",
+      "cost": 15,
+      "material": "cardstock",
+      "recipients": [
+        "all"
+      ],
+      "occasions": [
+        "all"
+      ],
+      "industries": [
+        "all"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "flask",
+      "name": "Insulated flask",
+      "category": "Drinkware",
+      "shape": "bottle",
+      "cost": 240,
+      "material": "stainless steel",
+      "recipients": [
+        "vip",
+        "clients",
+        "employees"
+      ],
+      "occasions": [
+        "newyear",
+        "appreciation"
+      ],
+      "industries": [
+        "banking",
+        "legal",
+        "healthcare",
+        "travel",
+        "auto"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "planner",
+      "name": "Weekly planner",
+      "category": "Stationery",
+      "shape": "notebook",
+      "cost": 96,
+      "material": "paper / board",
+      "recipients": [
+        "employees",
+        "vip"
+      ],
+      "occasions": [
+        "newyear",
+        "onboarding"
+      ],
+      "industries": [
+        "all"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "sleeve",
+      "name": "Laptop sleeve",
+      "category": "Bags",
+      "shape": "bag",
+      "cost": 198,
+      "material": "fabric",
+      "recipients": [
+        "employees",
+        "vip"
+      ],
+      "occasions": [
+        "onboarding",
+        "appreciation"
+      ],
+      "industries": [
+        "it",
+        "startups",
+        "creative",
+        "architecture"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "coaster",
+      "name": "Coaster pair",
+      "category": "Desk",
+      "shape": "mat",
+      "cost": 42,
+      "material": "cork",
+      "recipients": [
+        "clients",
+        "employees"
+      ],
+      "occasions": [
+        "christmas",
+        "appreciation"
+      ],
+      "industries": [
+        "coffee",
+        "hospitality",
+        "realestate"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "cap",
+      "name": "Printed cap",
+      "category": "Apparel",
+      "shape": "cap",
+      "cost": 82,
+      "material": "cotton blend",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "event"
+      ],
+      "industries": [
+        "fitness",
+        "agriculture",
+        "manufacturing",
+        "construction",
+        "auto"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "tee",
+      "name": "Printed T-shirt",
+      "category": "Apparel",
+      "shape": "tee",
+      "cost": 152,
+      "material": "cotton blend",
+      "recipients": [
+        "employees"
+      ],
+      "occasions": [
+        "event",
+        "onboarding"
+      ],
+      "industries": [
+        "fitness",
+        "startups",
+        "creative",
+        "media"
+      ],
+      "moq": 50,
+      "days": 7,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "polo",
+      "name": "Branded polo",
+      "category": "Apparel",
+      "shape": "tee",
+      "cost": 215,
+      "material": "cotton blend",
+      "recipients": [
+        "employees"
+      ],
+      "occasions": [
+        "event",
+        "onboarding"
+      ],
+      "industries": [
+        "manufacturing",
+        "construction",
+        "retail",
+        "hospitality"
+      ],
+      "moq": 50,
+      "days": 7,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "pouch",
+      "name": "Utility pouch",
+      "category": "Bags",
+      "shape": "bag",
+      "cost": 78,
+      "material": "fabric",
+      "recipients": [
+        "clients",
+        "employees"
+      ],
+      "occasions": [
+        "event",
+        "appreciation"
+      ],
+      "industries": [
+        "travel",
+        "beauty",
+        "auto",
+        "hospitality"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "tag",
+      "name": "Luggage tag",
+      "category": "Accessories",
+      "shape": "tag",
+      "cost": 39,
+      "material": "synthetic leather",
+      "recipients": [
+        "clients",
+        "vip"
+      ],
+      "occasions": [
+        "appreciation",
+        "event"
+      ],
+      "industries": [
+        "travel",
+        "hospitality",
+        "auto"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "sketch",
+      "name": "Sketchbook",
+      "category": "Stationery",
+      "shape": "notebook",
+      "cost": 95,
+      "material": "paper / board",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "onboarding",
+        "event"
+      ],
+      "industries": [
+        "architecture",
+        "creative",
+        "media",
+        "education"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "pencil",
+      "name": "Pencil set",
+      "category": "Stationery",
+      "shape": "pen",
+      "cost": 27,
+      "material": "wood",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "event"
+      ],
+      "industries": [
+        "architecture",
+        "education",
+        "agriculture"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "badge",
+      "name": "Badge holder",
+      "category": "Accessories",
+      "shape": "tag",
+      "cost": 38,
+      "material": "polyester / plastic",
+      "recipients": [
+        "employees"
+      ],
+      "occasions": [
+        "onboarding"
+      ],
+      "industries": [
+        "healthcare",
+        "education",
+        "manufacturing"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "deskmat",
+      "name": "Large desk mat",
+      "category": "Desk",
+      "shape": "mat",
+      "cost": 130,
+      "material": "rubber / fabric",
+      "recipients": [
+        "employees",
+        "vip"
+      ],
+      "occasions": [
+        "onboarding",
+        "newyear"
+      ],
+      "industries": [
+        "it",
+        "banking",
+        "legal",
+        "architecture",
+        "creative"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "organiser",
+      "name": "Executive organiser",
+      "category": "Desk",
+      "shape": "notebook",
+      "cost": 226,
+      "material": "synthetic leather",
+      "recipients": [
+        "vip",
+        "clients"
+      ],
+      "occasions": [
+        "appreciation",
+        "newyear"
+      ],
+      "industries": [
+        "banking",
+        "legal",
+        "realestate",
+        "architecture"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "tumbler",
+      "name": "Travel tumbler",
+      "category": "Drinkware",
+      "shape": "bottle",
+      "cost": 195,
+      "material": "stainless steel",
+      "recipients": [
+        "vip",
+        "clients",
+        "employees"
+      ],
+      "occasions": [
+        "christmas",
+        "appreciation"
+      ],
+      "industries": [
+        "coffee",
+        "travel",
+        "hospitality",
+        "fitness"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "seed",
+      "name": "Seed pencil pack",
+      "category": "Stationery",
+      "shape": "pen",
+      "cost": 31,
+      "material": "wood / paper",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "event",
+        "newyear"
+      ],
+      "industries": [
+        "agriculture",
+        "education",
+        "retail"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "towel",
+      "name": "Printed hand towel",
+      "category": "Apparel",
+      "shape": "mat",
+      "cost": 92,
+      "material": "cotton",
+      "recipients": [
+        "employees",
+        "clients"
+      ],
+      "occasions": [
+        "appreciation"
+      ],
+      "industries": [
+        "fitness",
+        "beauty",
+        "hospitality",
+        "healthcare"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "rigid",
+      "name": "Rigid presentation box",
+      "category": "Packaging",
+      "shape": "box",
+      "cost": 145,
+      "material": "rigid board",
+      "recipients": [
+        "all"
+      ],
+      "occasions": [
+        "all"
+      ],
+      "industries": [
+        "all"
+      ],
+      "moq": 50,
+      "days": 7,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "mirror",
+      "name": "Pocket mirror",
+      "category": "Accessories",
+      "shape": "mat",
+      "cost": 52,
+      "material": "metal / glass",
+      "recipients": [
+        "clients"
+      ],
+      "occasions": [
+        "appreciation"
+      ],
+      "industries": [
+        "beauty",
+        "retail"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    },
+    {
+      "id": "folder",
+      "name": "Document folder",
+      "category": "Stationery",
+      "shape": "notebook",
+      "cost": 102,
+      "material": "board / fabric",
+      "recipients": [
+        "clients",
+        "vip"
+      ],
+      "occasions": [
+        "onboarding",
+        "appreciation"
+      ],
+      "industries": [
+        "legal",
+        "realestate",
+        "banking",
+        "auto"
+      ],
+      "moq": 50,
+      "days": 5,
+      "verified": false,
+      "method": "Illustrative print / supplier approval required"
+    }
+  ],
+  "collections": [
+    {
+      "id": "fresh",
+      "name": "Fresh Start",
+      "occasion": "newyear",
+      "items": [
+        "calendar",
+        "pen",
+        "card",
+        "box"
+      ]
+    },
+    {
+      "id": "merry",
+      "name": "Merry Moments",
+      "occasion": "christmas",
+      "items": [
+        "mug",
+        "coaster",
+        "card",
+        "box"
+      ]
+    },
+    {
+      "id": "reset",
+      "name": "The 2027 Reset",
+      "occasion": "newyear",
+      "items": [
+        "planner",
+        "pen",
+        "calendar",
+        "card",
+        "box"
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green Beginnings",
+      "occasion": "newyear",
+      "items": [
+        "tote",
+        "notebook",
+        "seed",
+        "card",
+        "box"
+      ]
+    },
+    {
+      "id": "executive",
+      "name": "Executive Edition",
+      "occasion": "appreciation",
+      "items": [
+        "flask",
+        "organiser",
+        "pen",
+        "card",
+        "rigid"
+      ]
+    },
+    {
+      "id": "welcome",
+      "name": "Welcome Aboard",
+      "occasion": "onboarding",
+      "items": [
+        "notebook",
+        "bottle",
+        "pen",
+        "badge",
+        "box",
+        "card"
+      ]
+    },
+    {
+      "id": "desk",
+      "name": "Desk Upgrade",
+      "occasion": "onboarding",
+      "items": [
+        "mousepad",
+        "mug",
+        "notebook",
+        "pen",
+        "box",
+        "card"
+      ]
+    },
+    {
+      "id": "client",
+      "name": "Client Connect",
+      "occasion": "appreciation",
+      "items": [
+        "keychain",
+        "notebook",
+        "mug",
+        "box",
+        "card"
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel Companion",
+      "occasion": "appreciation",
+      "items": [
+        "tag",
+        "pouch",
+        "tumbler",
+        "box",
+        "card"
+      ]
+    },
+    {
+      "id": "event",
+      "name": "Event Essentials",
+      "occasion": "event",
+      "items": [
+        "tote",
+        "cap",
+        "notebook",
+        "card",
+        "box"
+      ]
+    },
+    {
+      "id": "creative",
+      "name": "Creative Edit",
+      "occasion": "event",
+      "items": [
+        "sketch",
+        "pencil",
+        "tote",
+        "card",
+        "box"
+      ]
+    },
+    {
+      "id": "active",
+      "name": "Active Days",
+      "occasion": "event",
+      "items": [
+        "bottle",
+        "towel",
+        "cap",
+        "card",
+        "box"
+      ]
+    }
+  ]
+}

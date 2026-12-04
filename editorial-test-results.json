@@ -1,0 +1,42 @@
+[
+  {
+    "test": "Single visible hero action",
+    "pass": true
+  },
+  {
+    "test": "Existing wordmark retained",
+    "pass": true
+  },
+  {
+    "test": "Original image loads",
+    "pass": true
+  },
+  {
+    "test": "Search below hero on home",
+    "pass": true
+  },
+  {
+    "test": "Primary action opens finder",
+    "pass": true
+  },
+  {
+    "test": "Search restored in header",
+    "pass": true
+  },
+  {
+    "test": "Search still functional after moving",
+    "pass": true
+  },
+  {
+    "test": "Search returns below hero",
+    "pass": true
+  },
+  {
+    "test": "Curated kit shortcut still works",
+    "pass": true
+  },
+  {
+    "test": "No JavaScript errors",
+    "pass": true
+  }
+]

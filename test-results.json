@@ -1,74 +1,282 @@
 [
   {
-    "test": "Default live scene visible",
+    "test": "Home default",
     "pass": true
   },
   {
-    "test": "All six surfaces present",
+    "test": "216 entries retained",
     "pass": true
   },
   {
-    "test": "Brand propagated across six surfaces",
+    "test": "20 collections retained",
     "pass": true
   },
   {
-    "test": "Coffee label present",
+    "test": "No default phantom cart",
     "pass": true
   },
   {
-    "test": "Box selected and personalised",
+    "test": "Operations excluded from nav",
     "pass": true
   },
   {
-    "test": "Detail crop changes viewBox",
+    "test": "Search goes to catalogue",
     "pass": true
   },
   {
-    "test": "Wide view restored",
+    "test": "Search matches notebook",
     "pass": true
   },
   {
-    "test": "Scene export 2304x1536",
+    "test": "Search finds results",
     "pass": true
   },
   {
-    "test": "Uploaded logo layer appears",
+    "test": "Quick view opens",
     "pass": true
   },
   {
-    "test": "Artwork revision saved",
+    "test": "Wishlist saves item",
     "pass": true
   },
   {
-    "test": "Individual product mode available",
+    "test": "Quick view adds product",
     "pass": true
   },
   {
-    "test": "Whole scene restored",
+    "test": "Cart count updates",
     "pass": true
   },
   {
-    "test": "Quote uses scene preview",
+    "test": "Wishlist filter returns saved item",
     "pass": true
   },
   {
-    "test": "Purchase blocked for unconfirmed rates",
+    "test": "Pagination starts at 24 items",
     "pass": true
   },
   {
-    "test": "Catalogue retained",
+    "test": "Next page works",
     "pass": true
   },
   {
-    "test": "Studio restores selected kit",
+    "test": "Previous page works",
     "pass": true
   },
   {
-    "test": "Desktop no JS errors",
+    "test": "Quote-only filter",
     "pass": true
   },
   {
-    "test": "Mobile no horizontal overflow",
+    "test": "Coffee category valid",
+    "pass": true
+  },
+  {
+    "test": "Ascending price order",
+    "pass": true
+  },
+  {
+    "test": "Comparison contains 2 products",
+    "pass": true
+  },
+  {
+    "test": "Quantity persists in state",
+    "pass": true
+  },
+  {
+    "test": "Studio accessible",
+    "pass": true
+  },
+  {
+    "test": "Six mapped surfaces",
+    "pass": true
+  },
+  {
+    "test": "Brand on all six surfaces",
+    "pass": true
+  },
+  {
+    "test": "Advanced settings collapsed",
+    "pass": true
+  },
+  {
+    "test": "Video controls collapsed",
+    "pass": true
+  },
+  {
+    "test": "Photo export dimensions",
+    "pass": true
+  },
+  {
+    "test": "Logo composited",
+    "pass": true
+  },
+  {
+    "test": "Revision saved",
+    "pass": true
+  },
+  {
+    "test": "Cart includes photographic scene",
+    "pass": true
+  },
+  {
+    "test": "Cart quantity updates",
+    "pass": true
+  },
+  {
+    "test": "Quote-only purchase blocked",
+    "pass": true
+  },
+  {
+    "test": "Invalid PIN rejected",
+    "pass": true
+  },
+  {
+    "test": "Valid PIN carries into form",
+    "pass": true
+  },
+  {
+    "test": "Enquiry saved in session",
+    "pass": true
+  },
+  {
+    "test": "Order remains in session",
+    "pass": true
+  },
+  {
+    "test": "Wishlist remains in session",
+    "pass": true
+  },
+  {
+    "test": "Staff demo retained",
+    "pass": true
+  },
+  {
+    "test": "Order appears in operations",
+    "pass": true
+  },
+  {
+    "test": "Customer order shown",
+    "pass": true
+  },
+  {
+    "test": "360px home: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "360px builder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "360px finder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "360px studio: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "360px quote: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "360px customer: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "360px ops: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "390px home: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "390px builder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "390px finder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "390px studio: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "390px quote: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "390px customer: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "390px ops: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "Mobile menu visible",
+    "pass": true
+  },
+  {
+    "test": "768px home: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "768px builder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "768px finder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "768px studio: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "768px quote: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "768px customer: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "768px ops: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "1024px home: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "1024px builder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "1024px finder: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "1024px studio: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "1024px quote: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "1024px customer: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "1024px ops: no horizontal overflow",
+    "pass": true
+  },
+  {
+    "test": "No JS errors",
     "pass": true
   }
 ]

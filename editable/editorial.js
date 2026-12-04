@@ -1,0 +1,3 @@
+// Move the same search controls without duplicating event handlers.
+function editorialHeader(){const home=document.getElementById('home').classList.contains('active');const form=document.getElementById('globalSearchForm');const notice=document.getElementById('editorialNotice');const slot=document.getElementById('editorialSearchSlot');const top=document.querySelector('.top');if(home){if(form.parentElement!==slot){slot.append(form,notice);}form.classList.remove('wrap');}else{if(form.parentElement!==top){top.append(form,notice);}form.classList.add('wrap');}}
+const editorialGo=go;go=function(id){editorialGo(id);editorialHeader();};editorialHeader();

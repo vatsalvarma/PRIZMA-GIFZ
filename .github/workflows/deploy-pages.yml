@@ -25,7 +25,8 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html .nojekyll _site/
-          cp coffee-scene.webp sample-branded-concept.png studio-desktop.png studio-mobile.png _site/
+          cp home-desktop.png home-mobile.png shop-desktop.png shop-mobile.png studio-desktop.png studio-mobile.png sample-branded-concept.png _site/
+          cp -r catalogue-images artwork-masters _site/
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

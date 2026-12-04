@@ -1,13 +1,17 @@
-# Exclude inherited source archives and private supplier mappings (NEVER deploy publicly)
-inherited-source/
+# Private supplier mappings and rate records (NEVER commit or deploy)
 PRIVATE_DO_NOT_DEPLOY/
+inherited-source/
 *.zip
+.env
 
-# OS / editor / Python artifacts
-.DS_Store
-Thumbs.db
-desktop.ini
+# Build / dependency / OS / Python artifacts
+node_modules/
+dist/
+target/
+_site/
 __pycache__/
 *.pyc
 .pytest_cache/
-_site/
+.DS_Store
+Thumbs.db
+desktop.ini
