@@ -1,6 +1,6 @@
 # PRIZMA-GIFZ V3.4 — Editorial Edition (GitHub Pages)
 
-- **Live site:** https://vatsalvarma.github.io/PRIZMA-GIFZ/
+- **Live site:** 
 - **Repository:** https://github.com/vatsalvarma/PRIZMA-GIFZ
 
 | Editorial Home | Catalogue Shop |
