@@ -1,7 +1,11 @@
-*.html linguist-vendored=true
-**/*.html linguist-vendored=true
-*.htm linguist-vendored=true
-**/*.htm linguist-vendored=true
+# Exclude everything by default
+* linguist-vendored=true
+**/* linguist-vendored=true
 
+# Include Python files only
 *.py linguist-vendored=false
 **/*.py linguist-vendored=false
+
+# Explicitly classify Python
+*.py linguist-language=Python
+**/*.py linguist-language=Python
