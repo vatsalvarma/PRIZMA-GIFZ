@@ -1,11 +1,17 @@
-# Exclude everything by default
-* linguist-vendored=true
-**/* linguist-vendored=true
+# Exclude HTML
+*.html linguist-detectable=false
+**/*.html linguist-detectable=false
 
-# Include Python files only
-*.py linguist-vendored=false
-**/*.py linguist-vendored=false
+# Exclude other languages
+*.java linguist-detectable=false
+**/*.java linguist-detectable=false
 
-# Explicitly classify Python
-*.py linguist-language=Python
-**/*.py linguist-language=Python
+*.js linguist-detectable=false
+**/*.js linguist-detectable=false
+
+*.css linguist-detectable=false
+**/*.css linguist-detectable=false
+
+# Include Python
+*.py linguist-detectable=true
+**/*.py linguist-detectable=true
