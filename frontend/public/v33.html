@@ -140,17 +140,19 @@ html:not(.dark-mode) .moon-icon{transform:rotate(0);opacity:1;color:var(--muted)
 .crumb a:hover{text-decoration:underline}
 
 /* Hero & PRIZMABRIXX Visuals */
-.hero{position:relative;overflow:hidden;border-radius:20px;padding:34px 0 42px;gap:48px}
-.hero-spotlight{position:absolute;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(245,145,40,0.16) 0%,rgba(245,145,40,0) 70%);pointer-events:none;transform:translate(-50%,-50%);opacity:0;transition:opacity .35s ease;z-index:0}
-.hero>*{position:relative;z-index:1}
-.eyebrow,.hero .eyebrow{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(245,145,40,0.10);border:1px solid rgba(245,145,40,0.26);color:var(--accent);font-family:var(--font-mono);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+.hero{position:relative;overflow:hidden;border-radius:20px;padding:18px 0 24px;gap:40px}
+.hero-spotlight{position:absolute!important;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(245,145,40,0.16) 0%,rgba(245,145,40,0) 70%);pointer-events:none;transform:translate(-50%,-50%);opacity:0;transition:opacity .35s ease;z-index:0}
+.hero>*:not(.hero-spotlight){position:relative;z-index:1}
+.eyebrow,.hero .eyebrow{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(245,145,40,0.10);border:1px solid rgba(245,145,40,0.26);color:var(--accent);font-family:var(--font-mono);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
 .hero h1{font-family:var(--font-heading);font-weight:600;letter-spacing:-.04em;color:var(--ink)}
 .hero h1 span{background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-style:normal;font-weight:700}
-.hero p{color:var(--muted)}
+.hero p{color:var(--muted);margin:18px 0 24px}
 .hero .actions button.primary{font-family:var(--font-heading);font-weight:600;font-size:18px;border-radius:999px;padding:15px 30px;min-height:56px}
-.heroimage{border-radius:20px;overflow:hidden;background:var(--paper-2);border:1px solid var(--line);box-shadow:var(--shadow-md)}
-.heroimage img{border-radius:0}
-.heroimage small{padding:10px 14px;background:var(--panel);color:var(--muted);text-align:right;border-top:1px solid var(--line)}
+.heroimage{display:flex;flex-direction:column;aspect-ratio:auto;border-radius:20px;overflow:hidden;background:var(--paper-2);border:1px solid var(--line);box-shadow:var(--shadow-md)}
+.heroimage img{width:100%;height:auto;aspect-ratio:1.25;max-height:480px;object-fit:cover;object-position:center 54%;border-radius:0;display:block}
+.heroimage small{display:block;padding:8px 14px;background:var(--panel);color:var(--muted);text-align:right;border-top:1px solid var(--line);font-size:11px}
+.editorial-discovery{border-top:1px solid var(--line);padding-top:16px;margin:0 0 18px}
+.section{padding:32px 0}.page,#collections{scroll-margin-top:155px}
 
 /* Glass Cards, Categories & Interactive Surfaces */
 .intent{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -490,13 +492,19 @@ const editorialGo=go;go=function(id){editorialGo(id);editorialHeader();};editori
     });
   }
 
+  let lenisInstance=null;
   try{
     if(typeof Lenis!=='undefined'&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches){
-      const lenis=new Lenis({duration:1.1,smoothWheel:true});
-      function raf(t){lenis.raf(t);requestAnimationFrame(raf)}
+      lenisInstance=new Lenis({duration:1.1,smoothWheel:true});
+      function raf(t){lenisInstance.raf(t);requestAnimationFrame(raf)}
       requestAnimationFrame(raf);
     }
   }catch{}
+
+  function resetTopScroll(){
+    window.scrollTo(0,0);
+    if(lenisInstance)try{lenisInstance.scrollTo(0,{immediate:true})}catch{}
+  }
 
   function animateActivePage(){
     if(typeof gsap==='undefined'||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
@@ -511,8 +519,9 @@ const editorialGo=go;go=function(id){editorialGo(id);editorialHeader();};editori
 
   if(typeof go==='function'){
     const prevGo=go;
-    go=function(id){prevGo(id);animateActivePage();};
+    go=function(id){prevGo(id);resetTopScroll();animateActivePage();};
   }
-  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',animateActivePage)}else{animateActivePage()}
+  window.addEventListener('load',()=>{if(!location.hash||location.hash==='#home')resetTopScroll()});
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',()=>{resetTopScroll();animateActivePage()})}else{resetTopScroll();animateActivePage()}
 })();
 </script></body></html>
